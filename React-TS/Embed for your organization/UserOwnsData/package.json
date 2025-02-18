@@ -14,8 +14,8 @@
     "typescript": "^5.3.3"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "lint": "eslint **/*.{ts,tsx} --quiet --fix"
   },
   "eslintConfig": {

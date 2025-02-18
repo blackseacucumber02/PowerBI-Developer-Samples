@@ -11,6 +11,8 @@ from services.updatecredentialsservice import UpdateCredentialsService
 from utils import Utils
 import requests
 
+import utils.transport
+import utils.session
 # Initialize the Flask app
 app = Flask(__name__)
 
